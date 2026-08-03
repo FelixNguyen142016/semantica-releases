@@ -1,5 +1,18 @@
-# semantica-releases
-This repository is for releases of Semantica - an AI-powered English learning tool
+# Semantica là gì?
+ 
+Semantica là một ứng dụng học từ vựng tiếng Anh chạy trên máy tính (macOS & Windows), được hỗ trợ bởi AI. Tra một từ, Semantica sẽ trả về định nghĩa, bản dịch tiếng Việt, câu ví dụ, và cả âm thanh phát âm — tất cả trong một lần tra cứu.
+ 
+**Tính năng chính:**
+ 
+- **Tra cứu bằng AI** — định nghĩa, phân loại từ, câu ví dụ và bản dịch tiếng Việt được tạo tự động cho mỗi từ bạn tra.
+- **Phát âm chuẩn** — âm thanh phát âm đi kèm mỗi từ.
+- **Ôn tập ngắt quãng (Spaced Repetition)** — hệ thống ôn tập giúp bạn nhớ từ lâu hơn, đúng lúc bạn sắp quên.
+- **Luyện tập & trò chơi** — các chế độ luyện tập tương tác để củng cố từ vựng đã học.
+- **Sắp xếp theo chủ đề** — nhóm từ vựng theo chủ đề bạn tự đặt, học có hệ thống hơn.
+- **Nhập/Xuất hàng loạt** — xuất kho từ vựng của bạn ra file, hoặc nhập một danh sách từ được chia sẻ bởi người dùng khác.
+Semantica hiện **miễn phí sử dụng** trong giai đoạn ra mắt này (xem giới hạn sử dụng hằng ngày trong [Điều Khoản Dịch Vụ](./TERMS.md)). Nếu bạn thấy ứng dụng hữu ích, bạn có thể ủng hộ để hỗ trợ quá trình phát triển — hoàn toàn tùy chọn, không bắt buộc.
+
+
 ## Cài đặt Semantica
 
 Bản `.dmg` (macOS) và `.exe` (Windows) của Semantica hiện chưa được ký số/công chứng (code-signed/notarized), nên hệ điều hành của bạn sẽ hiển thị cảnh báo trong lần mở đầu tiên. Đây là điều bình thường — dưới đây là cách vượt qua an toàn.
@@ -31,6 +44,19 @@ Chứng chỉ ký số cho macOS (Apple Developer Program) và Windows (Authenti
 Câu hỏi hoặc hỗ trợ: **send@mysemantica.com**
 
 ---
+## What is Semantica?
+ 
+Semantica is an AI-powered English vocabulary learning app for desktop (macOS & Windows). Look up a word, and Semantica returns a definition, Vietnamese translation, example sentences, and pronunciation audio — all in one lookup.
+ 
+**Key features:**
+ 
+- **AI-powered lookups** — definitions, word classification, example sentences, and Vietnamese translations generated automatically for every word you look up.
+- **Pronunciation audio** — spoken audio included with every word.
+- **Spaced repetition review** — a review system that resurfaces words right as you're about to forget them.
+- **Practice & games** — interactive practice modes to reinforce what you've learned.
+- **Topic organization** — group your vocabulary into your own topics for more structured study.
+- **Bulk import/export** — export your vocabulary to a file, or import a list shared by another Semantica user.
+Semantica is currently **free to use** during this launch phase (see the daily usage limits in the [Terms of Service](./TERMS.md)). If you find it useful, you're welcome to donate to support development — entirely optional, never required.
 
 ## Installing Semantica
 
