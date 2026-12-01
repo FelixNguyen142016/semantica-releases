@@ -1,6 +1,6 @@
 # Điều Khoản Dịch Vụ — Semantica
 
-_Cập nhật lần cuối: Tháng 8, 2026_
+_Cập nhật lần cuối: Tháng 12, 2026_
 
 ## Dịch vụ
 
@@ -39,7 +39,7 @@ Chúng tôi có quyền tạm ngưng các tài khoản lạm dụng dịch vụ.
 ## Tài khoản & dữ liệu
 
 - Tài khoản của bạn được gắn với địa chỉ email.
-- Hiện chưa có tính năng tự xóa tài khoản — hãy gửi email đến **send@mysemantica.com** để yêu cầu, chúng tôi sẽ xử lý thủ công.
+- Bạn có thể tự xóa tài khoản trong ứng dụng: **Giới thiệu › Tài khoản › Xóa tài khoản**. Nếu không thể, hãy gửi email đến **send@mysemantica.com**.
 - Xem [Chính Sách Bảo Mật](./PRIVACY.md) để biết chi tiết về dữ liệu chúng tôi thu thập và cách sử dụng.
 
 ## Không bảo hành
@@ -62,7 +62,7 @@ Các điều khoản này chịu sự điều chỉnh của pháp luật Việt 
 
 # Terms of Service — Semantica
 
-_Last updated: August 2026_
+_Last updated: December 2026_
 
 ## The service
 
@@ -101,7 +101,7 @@ We reserve the right to suspend accounts that abuse the service.
 ## Account & data
 
 - Your account is tied to your email address.
-- There's no self-service account deletion yet — email **send@mysemantica.com** to request it, and we'll process it manually.
+- You can delete your account yourself in the app: **About › Account › Delete account**. If you can't, email **send@mysemantica.com**.
 - See our [Privacy Policy](./PRIVACY.md) for details on what data we collect and how it's used.
 
 ## No warranty
